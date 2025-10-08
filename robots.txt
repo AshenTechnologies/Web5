@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ashentechnologies.com/sitemap.xml
